@@ -45,3 +45,4 @@ libs/
 !**/src/**/repo/
 
 ## 个性 ##
+CHANGELOG.md
